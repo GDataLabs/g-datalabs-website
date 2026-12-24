@@ -39,6 +39,14 @@
     {
       "source": "/guideai/:path*",
       "destination": "https://g-datalabs-guideai.vercel.app/guideai/:path*"
+    },
+    {
+      "source": "/slow-light",
+      "destination": "https://slow-light.vercel.app/"
+    },
+    {
+      "source": "/slow-light/(.*)",
+      "destination": "https://slow-light.vercel.app/$1"
     }
   ]
 }
